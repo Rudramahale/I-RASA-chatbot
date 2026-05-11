@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>I Rasa Perfumes - Chatbot</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+        <div class="chat-container">
+            <header class="chat-header">
+                <div class="brand-info">
+                    <div class="avatar">
+                        <i class="fa-solid fa-spray-can-sparkles"></i>
+                        <span class="status-indicator"></span>
+                    </div>
+                    <div class="brand-details">
+                        <h1>I Rasa Perfumes</h1>
+                        <p>Virtual Assistant</p>
+                    </div>
+                </div>
+                <div class="header-actions">
+                    <button class="action-btn"><i class="fa-solid fa-ellipsis-vertical"></i></button>
+                </div>
+            </header>
+            
+            <main class="chat-box" id="chat-box">
+                <div class="message bot">
+                    <div class="message-content">
+                        Hello! Welcome to I Rasa Perfumes. 🌟<br>
+                        I'm your virtual assistant. How can I help you today?<br><br>
+                        You can ask me about:
+                    </div>
+                    <div class="option-buttons" id="category-buttons">
+                        <span class="category-loading">Loading categories...</span>
+                    </div>
+                    <div class="message-time">Just now</div>
+                </div>
+            </main>
+
+            <div class="typing-indicator hidden" id="typing-indicator">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
